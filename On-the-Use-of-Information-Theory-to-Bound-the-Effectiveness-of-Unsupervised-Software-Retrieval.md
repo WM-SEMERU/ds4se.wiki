@@ -12,8 +12,8 @@ There are 5 information measures that complete the information manifold:
 - **Self-Information of source artifacts I(X)**. This is the entropy of a set of source artifacts or requirements. 
 - **Self-Information of target artifacts I(Y)**. This is the entropy of a set of target artifacts or source code.   
 - **Mutual Information I(X:Y)**. This is the amount of information that X can see of Y and the amount of information that Y can see of X. 
-- **Loss I(X|Y)**. This is the amount of information that comes into the "channel" but it does not come out (or never depicted in the target). 
-- **Noise I(Y|X)**. This is the amount of information that comes out (or found in the target) but it does not come in (or never depicted in the source). 
+- **Loss I(X|Y)**. This is the amount of information that comes into the "channel" but it does not come out (or never depicted in the target). Another way to say this is it is what has not been implemented in the system that was in the requirements.
+- **Noise I(Y|X)**. This is the amount of information that comes out (or found in the target) but it does not come in (or never depicted in the source). Another way to say this is it is additional functionality implemented into the system that wasn't in the requirements.
 
 Additionally, we introduce the concept of "Minimum Shared of Information" for entropy and extropy. 
 - **Minimum Shared of Information for Entropy**. This is the minimum number of tokens shared between the source and target set represented as entropy.
