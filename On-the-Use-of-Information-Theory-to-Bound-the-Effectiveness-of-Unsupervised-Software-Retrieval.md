@@ -14,8 +14,8 @@ There are 5 information measures that complete the information manifold:
 - **Noise I(Y|X)**. This is the amount of information that comes out (or found in the target) but it does not come in (or never depicted in the source). 
 
 Additionally, we introduce the concept of "Minimum Shared of Information" for entropy and extropy. 
-- Minimum Shared of Information for Entropy. This is the minimum number of tokens shared between the source and target set represented as entropy.
-- Minimum Shared of Information for Extropy. This is the minimum number of tokens shared between the source and target set represented as extropy.
+- **Minimum Shared of Information for Entropy**. This is the minimum number of tokens shared between the source and target set represented as entropy.
+- **Minimum Shared of Information for Extropy**. This is the minimum number of tokens shared between the source and target set represented as extropy.
 
 # Experiments 
 
