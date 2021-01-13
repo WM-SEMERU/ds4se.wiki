@@ -1,6 +1,8 @@
 # Approach: Information Transmission to Understand Unsupervised Retrieval
 Theoretically, software requirements are able to be transformed into multiple forms of information such as source code, test cases, or design artifacts. We are referring to those requirements or any initial/raw form of information as the source artifacts. On the other hand, the information that is a product of a transformation or alteration is considered a target artifact. In the software engineering context, a transformation could be any action or intervention that a software engineer applies to those requirements. Therefore, the concept of "transmission of information" can be seen as the programming task per se or any generative process. Such a generative process is producing the target artifacts.   
 
+The main idea of using Information Measures with Information Retrieval is to determine and quantify the boundaries of the effectiveness of Unsupervised Techniques. In other words, we want to demonstrate that data does not speak by themselves. Therefore, information retrieval techniques are insufficient approaches to produce reliable traceability links (or any other relationships among artifacts). However, we can also determine to what extent is the information lost during the transmission process (Requirements to Source Code) as well as to what extent is the information noise in target artifacts. The information noise might be relevant for security purposes (i.e., why a given source code is not covered by the requirements). 
+
 ## The Manifold of Information Measures
 ![](https://github.com/WM-SEMERU/ds4se/blob/master/blogs/datamining-ir/InforTransmissionRetrieval.png)
 
