@@ -53,3 +53,51 @@ Mutual Information - WMD Group by Loss
 
 Mutual Information - WMD Group by Noise
 ![](https://github.com/WM-SEMERU/ds4se/blob/master/blogs/datamining-ir/experiments/0.0.0-1/composable/mi-wmd-noise.png)
+
+## Baseline 0.0.2/3 [or sacp]
+### Exploratory Data Analysis for Interpretability 
+Manifold Analysis for Entropy Measures
+![Manifold Analysis for Entropy Measures](https://github.com/WM-SEMERU/ds4se/blob/master/blogs/datamining-ir/experiments/0.0.0-1/eda/manifoldEntropy.png)
+
+Scatter Matrix for Minimum Shared Entropy/Extropy
+![](https://github.com/WM-SEMERU/ds4se/blob/master/blogs/datamining-ir/experiments/0.0.2-3/eda/sharedInformation.png)
+
+Manifold Entropy Measures Distributions
+![](https://github.com/WM-SEMERU/ds4se/blob/master/blogs/datamining-ir/experiments/0.0.2-3/eda/manifoldDistributions.png)
+
+Shared Information Distributions
+![](https://github.com/WM-SEMERU/ds4se/blob/master/blogs/datamining-ir/experiments/0.0.2-3/eda/sharedDistributions.png)
+
+Manifold Entropy by Ground Truth 
+![](https://github.com/WM-SEMERU/ds4se/blob/master/blogs/datamining-ir/experiments/0.0.2-3/eda/manifoldGroundTruth.png)
+
+Shared Information by Ground Truth 
+![](https://github.com/WM-SEMERU/ds4se/blob/master/blogs/datamining-ir/experiments/0.0.2-3/eda/sharedGroundTruth.png)
+
+### Supervised Evaluation
+Word2Vec Precision-Recall-ROC
+![](https://github.com/WM-SEMERU/ds4se/blob/master/blogs/datamining-ir/experiments/0.0.2-3/supervised/supervisedWord2vec.png)
+
+Doc2Vec Precion-Recall-ROC
+![](https://github.com/WM-SEMERU/ds4se/blob/master/blogs/datamining-ir/experiments/0.0.2-3/supervised/supervisedDoc2vec.png)
+
+Word2Vec Precision-Recall-Gain [WMD]
+![](https://github.com/WM-SEMERU/ds4se/blob/master/blogs/datamining-ir/experiments/0.0.2-3/supervised/prg-w2v-wmd%5B0.278%5D.png)
+
+### Entropy vs Distance
+Corr WMD vs MSI-I
+![](https://github.com/WM-SEMERU/ds4se/blob/master/blogs/datamining-ir/experiments/0.0.2-3/entropy/corr-wmd-msi-i.png)
+
+Corr WMD vs MSI-X
+![](https://github.com/WM-SEMERU/ds4se/blob/master/blogs/datamining-ir/experiments/0.0.2-3/entropy/corr-wmd-msi-x.png)
+
+### Mutual Information
+Corr WMD vs MI
+![](https://github.com/WM-SEMERU/ds4se/blob/master/blogs/datamining-ir/experiments/0.0.2-3/entropy/corr-wmd-mi.png)
+
+### Composable Manifolds
+Mutual Information - WMD Group by Loss
+![](https://github.com/WM-SEMERU/ds4se/blob/master/blogs/datamining-ir/experiments/0.0.2-3/composable/mi-wmd-loss.png)
+
+Mutual Information - WMD Group by Noise
+![](https://github.com/WM-SEMERU/ds4se/blob/master/blogs/datamining-ir/experiments/0.0.2-3/composable/mi-wmd-noise.png)
