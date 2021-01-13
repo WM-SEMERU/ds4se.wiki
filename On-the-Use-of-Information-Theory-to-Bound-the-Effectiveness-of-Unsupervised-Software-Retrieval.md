@@ -7,11 +7,15 @@ Theoretically, software requirements are able to be transformed into multiple fo
 Information can be transmitted by copy or transformation. If we think about information in software systems, the information in the requirements X is transmitted by transformation f(X). The function f(X) is any generative process that uses the source information and produces an information outcome Y. The outcomes are software artifacts product of a generative process such as source code, test cases, or design diagrams. 
 
 There are 5 information measures that complete the information manifold:
-- Self-Information of source artifacts I(X). This is the entropy of a set of source artifacts or requirements. 
-- Self-Information of target artifacts I(Y). This is the entropy of a set of target artifacts or source code.   
-- Mutual Information I(X:Y). This is the amount of information that X can see of Y and the amount of information that Y can see of X. 
-- Loss I(X|Y). This is the amount of information that comes into the "channel" but it does not come out (or never depicted in the target). 
-- Noise I(Y|X). This is the amount of information that comes out (or found in the target) but it does not come in (or never depicted in the source). 
+- **Self-Information of source artifacts I(X)**. This is the entropy of a set of source artifacts or requirements. 
+- **Self-Information of target artifacts I(Y)**. This is the entropy of a set of target artifacts or source code.   
+- **Mutual Information I(X:Y)**. This is the amount of information that X can see of Y and the amount of information that Y can see of X. 
+- **Loss I(X|Y)**. This is the amount of information that comes into the "channel" but it does not come out (or never depicted in the target). 
+- **Noise I(Y|X)**. This is the amount of information that comes out (or found in the target) but it does not come in (or never depicted in the source). 
+
+Additionally, we introduce the concept of "Minimum Shared of Information" for entropy and extropy. 
+- Minimum Shared of Information for Entropy. This is the minimum number of tokens shared between the source and target set represented as entropy.
+- Minimum Shared of Information for Extropy. This is the minimum number of tokens shared between the source and target set represented as extropy.
 
 # Experiments 
 
