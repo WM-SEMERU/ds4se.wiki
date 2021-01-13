@@ -13,3 +13,15 @@ Manifold Analysis for Entropy Measures
 
 Scatter Matrix for Minimum Shared Entropy/Extropy
 ![](https://github.com/WM-SEMERU/ds4se/blob/master/blogs/datamining-ir/experiments/0.0.0-1/eda/sharedInformation.png)
+
+Manifold Entropy Measures Distributions
+![](https://github.com/WM-SEMERU/ds4se/blob/master/blogs/datamining-ir/experiments/0.0.0-1/eda/manifoldDistributions.png)
+
+Shared Information Distributions
+![](https://github.com/WM-SEMERU/ds4se/blob/master/blogs/datamining-ir/experiments/0.0.0-1/eda/sharedDistributions.png)
+
+Manifold Entropy by Ground Truth 
+![](https://github.com/WM-SEMERU/ds4se/blob/master/blogs/datamining-ir/experiments/0.0.0-1/eda/manifoldGroundTruth.png)
+
+Shared Information by round Truth 
+![](https://github.com/WM-SEMERU/ds4se/blob/master/blogs/datamining-ir/experiments/0.0.0-1/eda/sharedGroundTruth.png)
