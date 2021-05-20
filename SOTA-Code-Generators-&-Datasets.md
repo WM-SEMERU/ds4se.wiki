@@ -8,3 +8,7 @@ The following list shows the SOTA Code generators reported by other research gro
 
 ## Non-Autoregressive Generators
 * 2020 CodeBert [[mode]](https://github.com/microsoft/CodeBERT)
+
+The following list shows the SOTA Code Datasets reported by other research groups:
+* 2021 CodeNet [[project]](https://github.com/IBM/Project_CodeNet) [[repo]](https://github.com/IBM/Project_CodeNet)
+* 2020 CodeXGlue [[paper]](https://arxiv.org/pdf/2102.04664.pdf)
